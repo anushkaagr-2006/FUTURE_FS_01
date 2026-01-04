@@ -1,9 +1,10 @@
-# 🌟 Anushka Kumari Agrawal - Portfolio
+# 🌟 Portfolio Website – Internship Submission
 
-Hi! I’m **Anushka Kumari Agrawal**, a B.Tech CSE student and aspiring software engineer.  
-This is my **full-stack portfolio website**, showcasing my projects, skills, and experience.
+Hi! I’m **Anushka Kumari Agrawal**, a B.Tech Computer Science & Engineering student and aspiring software engineer.
 
-[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://anushka-portfolio-2006.vercel.app/)
+⚠️ This repository is a **submission-specific snapshot** of my full-stack portfolio project created as part of the  
+**Future Interns – Full Stack Web Development Internship Program**.  
+It is intended **only for evaluation purposes**.
 
 ---
 
